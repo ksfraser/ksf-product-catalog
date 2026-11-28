@@ -1,0 +1,21 @@
+{
+    "name": "ksfraser/ksf-product-catalog",
+    "description": "Product catalog import clients for Shopify, WooCommerce, and Weebly",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "KS Fraser"
+        }
+    ],
+    "require": {
+        "php": ">=7.3",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ksfraser\\ProductCatalog\\": "src/Ksfraser/ProductCatalog/"
+        }
+    }
+}
